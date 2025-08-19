@@ -1,0 +1,19 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+   
+  <!--  <bean id="rm" class="com.Autowiring.ReportManager" autowire ="byName"> -->
+  
+  <!-- <bean id ="rm" class="com.Autowiring.ReportManager" autowire ="byType"> -->
+  
+  <bean id="rm" class="com.Autowiring.ReportManager" autowire="constructor">
+   
+   <property name="pages" value="15"/>
+   
+   </bean>
+   
+   <bean id="pdf" class="com.Autowiring.PDF"/>
+   
+   <bean id="reportCreater" class="com.Autowiring.Excel" primary="true" /> 
+   
+   </beans>

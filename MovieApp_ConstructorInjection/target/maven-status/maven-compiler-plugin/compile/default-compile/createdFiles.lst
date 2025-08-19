@@ -1,0 +1,4 @@
+com\Movie\Main\MovieApp.class
+com\Movie\MovieFinder.class
+com\Movie\MovieFilter.class
+com\Movie\MovieModel.class

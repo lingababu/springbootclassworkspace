@@ -1,0 +1,33 @@
+package com.user.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+
+import com.user.dto.User;
+
+@Controller
+public class UserController {
+	
+	@GetMapping(value="/form ")
+	public String getFormPage(Model model) {
+
+		User user = new User();
+
+		model.addAttribute("User", user);
+
+		return "index";
+	}
+	
+	public String handleForm(@ModelAttribute("User") User user,  Model model) {
+		
+		model.addAttribute("username", user.getUserName());
+		model.addAttribute("email", user.getEmail());
+		model.addAttribute("phone Number", user.getPhoneNumber());
+		model.addAttribute("gender", user.getGender());
+		return null;
+		
+	}
+
+}

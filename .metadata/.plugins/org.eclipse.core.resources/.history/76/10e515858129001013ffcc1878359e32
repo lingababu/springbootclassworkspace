@@ -1,0 +1,19 @@
+package com.user.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+
+import com.user.dto.User;
+
+@Controller
+public class UserController {
+
+	public String getFormPage(Model model) {
+
+		User user = new User();
+		model.addAttribute("User", user);
+
+		return "index";
+	}
+
+}

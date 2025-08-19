@@ -1,0 +1,4 @@
+com\pack\Main\Main.class
+com\pack\configuration\Config.class
+com\pack\bean\Database.class
+com\pack\bean\Email.class
